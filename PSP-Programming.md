@@ -12,3 +12,4 @@ PSP Programmingに関連する何か
 - [ちとくのホームページ(新)](https://chitoku.jp/programming/psp/)
 - [ちとくのホームページ(旧)](http://chitoku.symphonic-net.com/pspprograming/)
 - [誰得PSPプログラミング日誌](http://estuibal14055.blog.fc2.com/)
+- [PSPSDK doxygen](http://psp.jim.sh/pspsdk-doc/index.html)
