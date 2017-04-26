@@ -8,6 +8,7 @@ PSP Programmingに関連する何か
 
 ## BookMark
 
+- [PSP自作ソフトプログラミング/開発wiki](https://www7.atwiki.jp/pspprogram/)
 - [ちとくのホームページ(新)](https://chitoku.jp/programming/psp/)
 - [ちとくのホームページ(旧)](http://chitoku.symphonic-net.com/pspprograming/)
 - [誰得PSPプログラミング日誌](http://estuibal14055.blog.fc2.com/)
